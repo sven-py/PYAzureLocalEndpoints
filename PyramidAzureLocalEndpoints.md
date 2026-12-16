@@ -23,10 +23,10 @@ Current SBE release information:
 
 | Id | Endpoint Description | Endpoint URL | Port | Notes | Arc gateway support | Required for |
 |---:|---|---|---:|---|---|---|
-| 1 | SBE Discovery Manifest endpoint | `pyramid-computer.com/wp-content/SBE/SBE_Discovery_PyramidComputer.xml` | 443 | Direct URL to the Pyramid Computer SBE Discovery XML manifest. | NO | Deployment & Post deployment |
-| 2 | SBE Manifest redirection link | `aka.ms/AzureStackSBEUpdate/PyramidComputer` | 443 | Microsoft redirection to the Pyramid Computer SBE Discovery Manifest: `https://pyramid-computer.com/wp-content/SBE/SBE_Discovery_PyramidComputer.xml`. | NO | Deployment & Post deployment |
-| 3 | SBE package download endpoint | `pyramid-computer.com/wp-content/SBE/` | 443 | Base download endpoint configured in the Pyramid Computer SBE Discovery XML. The exact package URL for each release is defined by the corresponding Discovery XML entry. | NO | Download Connector |
-| 4 | SBE release notes | `pyramid-computer.com/wp-content/SBE/sbe_release_notes` | 443 | Provides release information for Pyramid Computer Azure Local SBE packages. Also serves as the customer-facing information location referenced by the SBE notification. | NO | Deployment & Post deployment |
+| 1 | SBE Discovery Manifest endpoint | `pyramid-computer.com/wp-content/SBE/SBE_Discovery_PyramidComputer.xml` | 443 | Direct URL to the Pyramid Computer SBE Discovery XML manifest. | No | Deployment & Post deployment |
+| 2 | SBE Manifest redirection link | `aka.ms/AzureStackSBEUpdate/PyramidComputer` | 443 | Microsoft redirection to the Pyramid Computer SBE Discovery Manifest: `https://pyramid-computer.com/wp-content/SBE/SBE_Discovery_PyramidComputer.xml`. | No | Deployment & Post deployment |
+| 3 | SBE package download endpoint | `pyramid-computer.com/wp-content/SBE/` | 443 | Base download endpoint configured in the Pyramid Computer SBE Discovery XML. The exact package URL for each release is defined by the corresponding Discovery XML entry. | No | Download Connector |
+| 4 | SBE release notes | `pyramid-computer.com/wp-content/SBE/sbe_release_notes` | 443 | Provides release information for Pyramid Computer Azure Local SBE packages. Also serves as the customer-facing information location referenced by the SBE notification. | No | Deployment & Post deployment |
 
 ## Firewall considerations
 
@@ -34,5 +34,5 @@ Allow outbound HTTPS access (TCP 443) to the confirmed Pyramid Computer endpoint
 
 Before using this page as a production firewall allowlist, Pyramid Computer must confirm the exact package download URL. Arc gateway support should also be confirmed for each endpoint.
 
-Last updated: December 15, 2026
+Last updated: December 16, 2026
 
